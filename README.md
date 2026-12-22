@@ -12,7 +12,7 @@
 
 <div align="center">
  
-[![Version](https://img.shields.io/badge/version-4.0.0-white.svg)](https://github.com/your-username/scentuals)
+[![Version](https://img.shields.io/badge/version-5.0.0-white.svg)](https://github.com/your-username/scentuals)
 [![Tailwind CSS](https://img.shields.io/badge/Built_With-Tailwind_CSS-white)](https://tailwindcss.com/)
 [![Snipcart](https://img.shields.io/badge/Built_With-Snipcart-white)](https://snipcart.com/)
 [![Bing AI Image Gen](https://img.shields.io/badge/Built_With-Bing_AI_Image_Generator-white)](https://www.bing.com/images/create)
@@ -43,6 +43,8 @@
 | **Tailwind CSS**   	| 🎨 Enables responsive, modern design with utility-first styling.    	|
 | **Snipcart**       	| 🛒 Adds shopping cart and secure checkout capabilities.             	|
 | **Bing AI Image Gen**  | 🧠 Generates unique product images for visual engagement.           	|
+| **Formspree**      	| 📬 Delivers contact messages. If the request fails, the note is kept in this browser. |
+| **Vercel**         	| 🌐 Hosts the live demo.	|
 
 <br/>
 
@@ -50,8 +52,42 @@
 
 - 💳 **E-Commerce Functionality**: Add-to-cart, checkout, and order handling via Snipcart.
 - 🖼️ **AI-Generated Imagery**: Product visuals created using Bing AI Image Generator.
-- 📱 **Fully Responsive**: Tailored experience across mobile, tablet, and desktop.
+- 📱 **Fully Responsive**: Tailored experience across mobile, tablet, and desktop, with a hamburger menu on small screens.
 - ⚡ **Fast and Lightweight**: Optimized for performance with minimal dependencies.
+- 🧭 **Site Navigation**: Collection, About, and Contact on every page, plus a cart total and item count.
+- 🧴 **Collection Filters**: All, Unisex, Women, and Men using a selection filter.
+- 🌿 **Scent Notes**: Each bottle lists Top, Heart, and Base notes.
+- 🧾 **Demo Checkout**: Billing and shipping open with demo details.
+
+<br/>
+
+## 🗺️ Pages
+
+| Page | What it does |
+|------|----------------|
+| [Home](https://scentuals.vercel.app/) | Hero, filterable collection, scent notes, quantities, and add to cart |
+| About | The three bottles and a note that the shop is a demo |
+| Contact | Question form and a link back to the collection |
+
+<br/>
+
+## 🧪 Try the Demo
+
+1. Open the collection, filter by Unisex, Women, or Men, set a quantity from 1 to 24, and add a bottle.
+2. Open the cart and check out. Billing and shipping are already filled with the demo details below.
+3. Continue to payment and enter the Snipcart test card.
+
+| Field | Demo value |
+|-------|------------|
+| Name | Demo Shopper |
+| Email | `demo@scentuals.com` |
+| Address | 100 Fragrance Ave, Los Angeles, CA 90012 |
+| Phone | 2135550148 |
+| Test card | `4242 4242 4242 4242` |
+| Expiry | Any future date |
+| CVC | Any 3 digits |
+
+A declined test payment uses `4000 0000 0000 0002`. Checkout runs in Snipcart test mode, so no real charge is made.
 
 <br/>
 
