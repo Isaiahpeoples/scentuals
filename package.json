@@ -1,14 +1,14 @@
 {
-  "name": "tail",
+  "name": "scentuals",
   "version": "1.0.0",
-  "main": "index.js",
+  "private": true,
   "scripts": {
     "tw:build": "npx tailwindcss -i ./styles/input.css -o ./src/output.css --watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "author": "",
-  "license": "ISC",
-  "description": "",
+  "engines": {
+    "node": "26.x"
+  },
   "devDependencies": {
     "tailwindcss": "^3.3.3"
   }

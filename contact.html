@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400;1,9..40,700&family=DM+Serif+Text:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <title>Scentuals | Contact</title>
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link href="./styles/site.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <a class="brand" href="index.html">
+        <strong>Scentuals</strong>
+        <span>Discover the perfect scent</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#collection">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="snipcart-checkout cart-button" type="button" aria-label="Open cart">
+          <span class="snipcart-total-price">$0.00</span>
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="snipcart-items-count">0</span>
+        </button>
+        <button class="snipcart-customer-signin account-button" type="button" aria-label="Sign in">
+          <i class="fa-solid fa-user"></i>
+        </button>
+      </div>
+    </nav>
+
+    <main class="section page-hero">
+      <h1 class="section-title">Contact</h1>
+      <p class="section-lead">Ask about a scent, a gift, or an order.</p>
+      <div class="contact-layout">
+        <form class="panel contact-form" id="contact-form">
+          <label>Name<input name="name" required autocomplete="name" /></label>
+          <label>Email<input name="email" type="email" required autocomplete="email" /></label>
+          <label>
+            Topic
+            <select name="topic">
+              <option>General question</option>
+              <option>Choosing a scent</option>
+              <option>Gift help</option>
+              <option>Order help</option>
+            </select>
+          </label>
+          <label>Message<textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send message</button>
+          <p class="form-message" id="form-message" role="status"></p>
+        </form>
+        <aside class="panel">
+          <h2>The Collection</h2>
+          <p>Equinox, Serenity Blossom, and Cobalt Edge are on the collection page, with notes and prices.</p>
+          <p><a href="index.html#collection">See the fragrances</a></p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="index.html#collection">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="socials">
+        <a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://youtube.com" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p class="copyright">Copyright &copy; Scentuals <span id="year"></span>. All Rights Reserved</p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./snipcart.js"></script>
+  </body>
+</html>

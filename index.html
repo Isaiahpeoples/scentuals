@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,190 +10,170 @@
       rel="stylesheet"
     />
     <title>Scentuals</title>
-    <!-- favicon -->
     <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
-    <!-- font-awesome -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
     />
     <link href="./src/output.css" rel="stylesheet" />
-     <script src="./script.js"></script>
-    <script src="./snipcart.js"></script>
-
-   </head>
+    <link href="./styles/site.css" rel="stylesheet" />
+  </head>
   <body>
-    <nav class="py-2 px-4 bg-black text-white sticky top-0 z-10 flex">
-      <div>
-        <h1 class="text-2xl"><span class="italic">Scentuals</span></h1>
-        <p class="text-slate-400">Discover the perfect scent</p>
+    <nav class="site-nav">
+      <a class="brand" href="index.html">
+        <strong>Scentuals</strong>
+        <span>Discover the perfect scent</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#collection" aria-current="page">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </div>
-      <div class="ml-auto my-auto">
-        <button class="snipcart-checkout flex items-center relative">
-          <span class="snipcart-total-price text-sm">$0.00</span>
-          <i class="fa-solid fa-cart-shopping text-3xl p-2"></i>
-          <span
-            class="snipcart-items-count absolute top-0 right-0 bg-blue-500 block w-5 h-5 text-xs rounded-full leading-5"
-            >0</span
-          >
+      <div class="nav-actions">
+        <button class="snipcart-checkout cart-button" type="button" aria-label="Open cart">
+          <span class="snipcart-total-price">$0.00</span>
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="snipcart-items-count">0</span>
         </button>
-      </div>
-      <div class="pl-4 my-auto">
-        <button class="snipcart-customer-signin pl-4 border-l border-l-white">
-          <i class="fa-solid fa-user text-3xl"></i>
+        <button class="snipcart-customer-signin account-button" type="button" aria-label="Sign in">
+          <i class="fa-solid fa-user"></i>
         </button>
       </div>
     </nav>
+
     <main>
-      <header
-        class="flex bg-[url('../assets/bg.jpg')] bg-cover h-[calc(100vh-72px)] min-h-[400px]"
-      >
-        <div class="m-auto text-center">
-          <h1 class="text-3xl mb-8"><span class="italic">Scentuals</span></h1>
-          <h1
-            class="mb-8 drop-shadow-lg text-7xl underline text-black decoration-black underline-offset-8"
-          >
-            Find YOUR scent
-          </h1>
-          <p class="text-lg mb-8 drop-shadow-lg">Fragrances for men & women</p>
-          <button
-            id="btn-browse-collection"
-            class="bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors"
-          >
-            Browse the collection
-          </button>
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="hero-kicker">Scentuals</p>
+          <h1>Find YOUR scent</h1>
+          <p class="hero-line">Fragrances for men and women</p>
+          <button id="btn-browse-collection" class="btn" type="button">Browse the collection</button>
         </div>
       </header>
-      <!-- PRODUCT 1 -->
-      <section
-        id="product-1"
-        class="product md:flex max-w-screen-xl mx-auto p-20 items-center gap-6"
-      >
-        <div class="border rounded-md md:min-w-[30%] md:max-w-[30%]">
-          <img src="./assets/1.jpg" alt="Equinox" />
+
+      <section class="section" id="collection">
+        <h2 class="section-title">The Collection</h2>
+        <p class="section-lead">Three fragrances, each with its own opening, heart, and finish. Filter by who they are made for, then add a bottle to the cart.</p>
+        <div class="filters" role="group" aria-label="Filter fragrances">
+          <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+          <button class="filter-btn" type="button" data-filter="unisex">Unisex</button>
+          <button class="filter-btn" type="button" data-filter="women">Women</button>
+          <button class="filter-btn" type="button" data-filter="men">Men</button>
         </div>
-        <div class="flex-grow">
-          <h1 class="text-7xl">Equinox</h1>
-          <p class="mt-8">
-            Introducing Equinox, a captivating unisex fragrance that effortlessly blends sweetness with sophistication. This scent offers a harmonious balance of floral, fruity, and warm notes. Top notes of juicy pear and zesty bergamot create a fresh, inviting opening. The heart blooms with delicate jasmine and soft lavender, adding a touch of elegance. Finally, base notes of creamy sandalwood and sweet vanilla provide warmth and depth. Equinox is a versatile, enchanting fragrance that envelops the wearer in a sweet, yet refined aroma, offering a perfect balance of freshness, elegance, and warmth for any occasion.
-          </p>
-          <p class="text-2xl mt-8">$79.99</p>
-          <label class="text-sm mt-8 inline-block">Quantity</label>
-          <div class="grid grid-cols-[100px_1fr] gap-8">
-            <input
-              class="quantity border border-black rounded-md text-center px-2"
-              type="number"
-              value="1"
-              min="1"
-            />
-            <button
-              data-item-id="Equinox"
-              data-item-price="79.99"
-              data-item-description="Equinox blends pear, bergamot, jasmine, lavender, sandalwood, and vanilla for a sweet, elegant fragrance that’s fresh and refined."
-              data-item-image="./assets/1.jpg"
-              data-item-name="Equinox"
-              data-item-url="/"
-              class="snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors"
-            >
-              Add to cart
-            </button>
-          </div>
+
+        <div class="product-grid">
+          <article class="product product-card" data-category="unisex">
+            <img src="./assets/1.jpg" alt="Equinox perfume bottle" />
+            <div class="product-body">
+              <p class="eyebrow">Unisex</p>
+              <h2>Equinox</h2>
+              <ul class="notes">
+                <li><strong>Top:</strong> Pear, Bergamot</li>
+                <li><strong>Heart:</strong> Jasmine, Lavender</li>
+                <li><strong>Base:</strong> Sandalwood, Vanilla</li>
+              </ul>
+              <p class="price">$79.99</p>
+              <div class="buy-row">
+                <input class="quantity" type="number" value="1" min="1" max="24" aria-label="Equinox quantity" />
+                <button
+                  data-item-id="Equinox"
+                  data-item-price="79.99"
+                  data-item-description="Equinox blends pear, bergamot, jasmine, lavender, sandalwood, and vanilla for a sweet, elegant fragrance."
+                  data-item-image="./assets/1.jpg"
+                  data-item-name="Equinox"
+                  data-item-url="/index.html"
+                  data-item-quantity="1"
+                  class="snipcart-add-item btn"
+                  type="button"
+                >
+                  Add to cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product product-card" data-category="women">
+            <img src="./assets/2.jpg" alt="Serenity Blossom perfume bottle" />
+            <div class="product-body">
+              <p class="eyebrow">Women</p>
+              <h2>Serenity Blossom</h2>
+              <ul class="notes">
+                <li><strong>Top:</strong> Citrus, Peach</li>
+                <li><strong>Heart:</strong> Jasmine, Rose, Peony</li>
+                <li><strong>Base:</strong> Sandalwood, Amber, Vanilla</li>
+              </ul>
+              <p class="price">$49.99</p>
+              <div class="buy-row">
+                <input class="quantity" type="number" value="1" min="1" max="24" aria-label="Serenity Blossom quantity" />
+                <button
+                  data-item-id="serenity-blossom"
+                  data-item-price="49.99"
+                  data-item-description="Serenity Blossom blends citrus, peach, jasmine, rose, peony, sandalwood, amber, and vanilla."
+                  data-item-image="./assets/2.jpg"
+                  data-item-name="Serenity Blossom"
+                  data-item-url="/index.html"
+                  data-item-quantity="1"
+                  class="snipcart-add-item btn"
+                  type="button"
+                >
+                  Add to cart
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product product-card" data-category="men">
+            <img src="./assets/3.jpg" alt="Cobalt Edge cologne bottle" />
+            <div class="product-body">
+              <p class="eyebrow">Men</p>
+              <h2>Cobalt Edge</h2>
+              <ul class="notes">
+                <li><strong>Top:</strong> Bergamot, Green apple</li>
+                <li><strong>Heart:</strong> Black pepper, Lavender, Vetiver</li>
+                <li><strong>Base:</strong> Amber, Sandalwood, Tonka bean</li>
+              </ul>
+              <p class="price">$39.99</p>
+              <div class="buy-row">
+                <input class="quantity" type="number" value="1" min="1" max="24" aria-label="Cobalt Edge quantity" />
+                <button
+                  data-item-id="cobalt-edge"
+                  data-item-price="39.99"
+                  data-item-description="Cobalt Edge combines bergamot, apple, black pepper, lavender, vetiver, amber, sandalwood, and tonka bean."
+                  data-item-image="./assets/3.jpg"
+                  data-item-name="Cobalt Edge"
+                  data-item-url="/index.html"
+                  data-item-quantity="1"
+                  class="snipcart-add-item btn"
+                  type="button"
+                >
+                  Add to cart
+                </button>
+              </div>
+            </div>
+          </article>
         </div>
-      </section>
-      <!-- PRODUCT 2 -->
-      <section
-        class="product md:flex flex-row-reverse max-w-screen-xl mx-auto p-20 items-center gap-6"
-      >
-        <div class="border rounded-md md:min-w-[30%] md:max-w-[30%]">
-          <img src="./assets/2.jpg" alt="Serenity Blossom" />
-        </div>
-        <div class="flex-grow">
-          <h1 class="text-7xl">Serenity Blossom</h1>
-          <p class="mt-8">
-            Introducing Serenity Blossom, a captivating women’s perfume that evokes elegance and grace. This fragrance opens with fresh top notes of vibrant citrus and ripe peach, creating a bright, uplifting aura. The heart reveals a bouquet of delicate jasmine, romantic rose, and soft peony, enveloping you in a floral symphony. Base notes of creamy sandalwood, warm amber, and sweet vanilla add depth and warmth, leaving a lasting, irresistible impression. Serenity Blossom is a refined, timeless fragrance that beautifully balances freshness with floral richness, perfect for any occasion where elegance is key.
-          </p>
-          <p class="text-2xl mt-8">$49.99</p>
-          <label class="text-sm mt-8 inline-block">Quantity</label>
-          <div class="grid grid-cols-[100px_1fr] gap-8">
-            <input
-              class="quantity border border-black rounded-md text-center px-2"
-              type="number"
-              value="1"
-              min="1"
-            />
-            <button
-              data-item-id="serenity-blossom"
-              data-item-price="49.99"
-              data-item-description="Serenity Blossom blends citrus, peach, jasmine, rose, peony, sandalwood, amber, and vanilla for a fresh, elegant, floral fragrance."
-              data-item-image="./assets/2.jpg"
-              data-item-name="Serenity Blossom"
-              data-item-url="/"
-              class="snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors"
-            >
-              Add to cart
-            </button>
-          </div>
-        </div>
-      </section>
-      <!-- PRODUCT 3 -->
-      <section
-        class="product md:flex max-w-screen-xl mx-auto p-20 items-center gap-6"
-      >
-        <div class="border rounded-md md:min-w-[30%] md:max-w-[30%]">
-          <img src="./assets/3.jpg" alt="Cobalt Edge" />
-        </div>
-        <div class="flex-grow">
-          <h1 class="text-7xl">Cobalt Edge</h1>
-          <p class="mt-8">
-            Cobalt Edge is a refined men’s cologne that exudes strength and sophistication. It opens with fresh, energizing top notes of bergamot and green apple, offering a crisp, lively start. The heart unfolds with a rich blend of spicy black pepper, aromatic lavender, and earthy vetiver, creating depth and complexity. Base notes of warm amber, smooth sandalwood, and musky tonka bean provide a powerful, lasting foundation. Cobalt Edge balances invigorating freshness with warm, spicy, and woody accords, making it the perfect fragrance for the modern man who desires a bold, unforgettable scent.
-          </p>
-          <p class="text-2xl mt-8">$39.99</p>
-          <label class="text-sm mt-8 inline-block">Quantity</label>
-          <div class="grid grid-cols-[100px_1fr] gap-8">
-            <input
-              class="quantity border border-black rounded-md text-center px-2"
-              type="number"
-              value="1"
-              min="1"
-            />
-            <button
-              data-item-id="cobalt-edge"
-              data-item-price="39.99"
-              data-item-description="Cobalt Edge combines bergamot, apple, black pepper, lavender, vetiver, amber, sandalwood, and tonka bean for a bold, sophisticated scent."
-              data-item-image="./assets/3.jpg"
-              data-item-name="Cobalt Edge"
-              data-item-url="/"
-              class="snipcart-add-item bg-black text-white uppercase px-6 py-4 cursor-pointer font-bold rounded-md hover:bg-zinc-700 transition-colors"
-            >
-              Add to cart
-            </button>
-          </div>
-        </div>
+        <p class="empty-filter" id="empty-filter">No fragrances match that filter.</p>
       </section>
     </main>
-    <footer
-      class="text-white text-3xl p-20 bg-gradient-to-r from-slate-800 to-zinc-800"
-    >
-      <div class="flex justify-center gap-8">
-        <a href="https://facebook.com">
-          <i
-            class="fa-brands fa-facebook hover:text-blue-500 transition-colors"
-          ></i>
-        </a>
-        <a href="https://youtube.com">
-          <i
-            class="fa-brands fa-youtube hover:text-red-500 transition-colors"
-          ></i>
-        </a>
-        <a href="https://instagram.com">
-          <i
-            class="fa-brands fa-instagram hover:text-pink-500 transition-colors"
-          ></i>
-        </a>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="index.html#collection">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
       </div>
-      <p class="flex justify-center py-4 text-lg">
-        Copyright &copy; Scentuals 2025. All Rights Reserved
-      </p>
+      <div class="socials">
+        <a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://youtube.com" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p class="copyright">Copyright &copy; Scentuals <span id="year"></span>. All Rights Reserved</p>
     </footer>
+
+    <script src="./script.js"></script>
+    <script src="./snipcart.js"></script>
   </body>
 </html>

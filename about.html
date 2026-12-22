@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,700;1,9..40,400;1,9..40,700&family=DM+Serif+Text:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <title>Scentuals | About</title>
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link href="./styles/site.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="site-nav">
+      <a class="brand" href="index.html">
+        <strong>Scentuals</strong>
+        <span>Discover the perfect scent</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="index.html#collection">Collection</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="snipcart-checkout cart-button" type="button" aria-label="Open cart">
+          <span class="snipcart-total-price">$0.00</span>
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="snipcart-items-count">0</span>
+        </button>
+        <button class="snipcart-customer-signin account-button" type="button" aria-label="Sign in">
+          <i class="fa-solid fa-user"></i>
+        </button>
+      </div>
+    </nav>
+
+    <main class="section page-hero">
+      <h1 class="section-title">About Scentuals</h1>
+      <div class="prose">
+        <p>Scentuals is a small fragrance collection built around three bottles: Equinox, Serenity Blossom, and Cobalt Edge. Each scent is written as a short story of top, heart, and base notes, so you can tell how it opens and how it settles.</p>
+        <p>Equinox is the unisex bottle, bright at first and warm by the end. Serenity Blossom is the floral perfume, soft citrus over rose and peony. Cobalt Edge is the cologne, crisp fruit and pepper over amber and tonka.</p>
+        <p>The shop is a demo. Add a bottle, open the cart, and check out with Snipcart.</p>
+        <p><a class="btn" href="index.html#collection">Browse the collection</a></p>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-links">
+        <a href="index.html#collection">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="socials">
+        <a href="https://facebook.com" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+        <a href="https://youtube.com" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        <a href="https://instagram.com" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+      <p class="copyright">Copyright &copy; Scentuals <span id="year"></span>. All Rights Reserved</p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <script src="./snipcart.js"></script>
+  </body>
+</html>
